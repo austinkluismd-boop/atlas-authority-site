@@ -11,9 +11,11 @@ def alnum(s): return re.sub(r"[^a-z0-9]", "", s.lower())
 def shares(a, b, n=5):
     return any(a[i:i+n] in b for i in range(max(0, len(a)-n+1))) if len(a) >= n else False
 rows, seen, drops = [], set(), {}
-for fn in sorted(glob.glob(os.path.join(OUT, "contacts_US-*.csv"))):
+for fn in sorted(glob.glob(os.path.join(OUT, "contacts_*.csv"))):
     for r in csv.DictReader(open(fn)):
-        e = re.sub(r"^[^a-z0-9]+", "", r["email"].strip().lower().replace("%20", ""))
+        e = r["email"].strip().lower().replace("%20", "")
+        e = re.sub(r"^(u003[ce]|x3[ce]|mailto:)+", "", e)
+        e = re.sub(r"^[^a-z0-9]+", "", e)
         if e in seen or "@" not in e: continue
         lp, dom = e.split("@", 1)
         host = urllib.parse.urlparse(r["website"] if r["website"].startswith("http") else "http://" + r["website"]).netloc.lower().removeprefix("www.") if r["website"] else ""

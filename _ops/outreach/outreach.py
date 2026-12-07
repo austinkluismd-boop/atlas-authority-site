@@ -20,6 +20,7 @@ TEMPLATE = os.path.join(HERE, "email_v1.txt")
 SUPP = os.path.join(HERE, "suppression.txt")
 LOG = os.path.join(HERE, "sent_log.csv")
 HARD_CAP, DEFAULT_CAP = 1500, 300
+RAMP = [300, 500, 750, 1000]  # new-sender warm-up, then the 1,000/day goal
 ALIAS = "founder@atlas-authority.com"
 
 def load_template():
@@ -32,7 +33,8 @@ def render(body, row):
     row = dict(row, finding=f)
     out = body.format(first_name=(row.get("first_name") or "there").strip(),
                       practice=(row.get("practice") or "your practice").strip(), finding=f)
-    return out.replace("\n\n\n", "\n\n")
+    import re as _re
+    return _re.sub(r"\n{3,}", "\n\n", out)
 
 def suppressed():
     s = set()
@@ -53,7 +55,7 @@ def replied_domains(user, pw, domains):
     M = imaplib.IMAP4_SSL("imap.gmail.com", 993); M.login(user, pw); M.select("INBOX", readonly=True)
     hit = set()
     for d in domains:
-        typ, data = M.search(None, 'FROM', '"@%s"' % d)
+        typ, data = M.search(None, 'FROM', '"%s"' % (d if "@" in d else "@" + d))
         if typ == "OK" and data[0].split(): hit.add(d)
     M.logout(); return hit
 
@@ -84,6 +86,11 @@ def main():
     live = "--live" in sys.argv
     cap = DEFAULT_CAP
     if "--limit" in sys.argv: cap = int(sys.argv[sys.argv.index("--limit") + 1])
+    if "--ramp" in sys.argv and os.path.exists(LOG):
+        days = sorted({r["ts"][:10] for r in csv.DictReader(open(LOG)) if r["status"] == "sent"})
+        today = datetime.date.today().isoformat()
+        n = len([d for d in days if d < today])
+        cap = min(cap, RAMP[min(n, len(RAMP) - 1)])
     cap = min(cap, HARD_CAP) - sent_today()
     supp, done = suppressed(), already_sent()
     todo = []
@@ -91,9 +98,13 @@ def main():
         e = r["email"].strip().lower(); dom = e.split("@")[-1]
         if e in supp or "@" + dom in supp or e in done: continue
         todo.append(r)
-    doms = {r["email"].split("@")[-1].lower() for r in todo}
-    rep = replied_domains(user, pw, doms) if doms else set()
-    todo = [r for r in todo if r["email"].split("@")[-1].lower() not in rep][:max(cap, 0)]
+    FREE = {"gmail.com","outlook.com","hotmail.com","yahoo.com","aol.com","icloud.com","me.com","msn.com","live.com","earthlink.net","comcast.net","att.net","sbcglobal.net","cox.net","bellsouth.net","verizon.net","protonmail.com","charter.net"}
+    def key(e):  # free-mail: match the exact sender; business domain: any reply from the practice counts
+        e = e.strip().lower(); d = e.split("@")[-1]
+        return e if d in FREE else d
+    keys = {key(r["email"]) for r in todo}
+    rep = replied_domains(user, pw, keys) if keys else set()
+    todo = [r for r in todo if key(r["email"]) not in rep][:max(cap, 0)]
     print("eligible=%d replied_domains=%d sending=%d live=%s" % (len(rows), len(rep), len(todo), live))
     new = not os.path.exists(LOG)
     with open(LOG, "a", newline="") as fh:

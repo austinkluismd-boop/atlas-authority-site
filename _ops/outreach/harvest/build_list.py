@@ -25,30 +25,32 @@ BAD_EXT = (".png",".jpg",".jpeg",".gif",".webp",".svg",".css",".js")
 BAD_LOCAL = ("noreply","no-reply","donotreply","example","sentry","wixpress","privacy","abuse","webmaster","postmaster")
 NOHARVEST = re.compile(r"(do not (harvest|collect)|not be used for unsolicited|no unsolicited (commercial )?e-?mail|harvesting .{0,40}prohibited)", re.I)
 FREEMAIL = {"gmail.com","outlook.com","hotmail.com","yahoo.com","aol.com","icloud.com","me.com","msn.com","live.com","earthlink.net","comcast.net","att.net","sbcglobal.net","cox.net","bellsouth.net","verizon.net","protonmail.com","charter.net"}
-PAGES = ["", "/contact", "/contact-us", "/contact/", "/about", "/about-us"]
+PAGES = ["", "/contact", "/contact-us", "/about"]
 
 def overpass(state):
-    parts = "".join(f'{q}["website"](area.s);{q}["contact:website"](area.s);{q}["email"](area.s);' for qs in CATS.values() for q in qs)
-    q = f'[out:json][timeout:300];area["ISO3166-2"="{state}"]->.s;({parts});out tags center;'
+    rows = {}
+    for cat, qs in CATS.items():
+        parts = "".join(f'{q}["website"](area.s);{q}["contact:website"](area.s);{q}["email"](area.s);' for q in qs)
+        q = f'[out:json][timeout:240];area["ISO3166-2"="{state}"]->.s;({parts});out tags center;'
+        for el in _overpass_query(q):
+            t = el.get("tags", {})
+            site = t.get("website") or t.get("contact:website") or ""
+            rows[(t.get("name",""), site)] = {"name": t.get("name",""), "category": cat, "website": site, "osm_email": t.get("email") or t.get("contact:email") or "",
+                     "phone": t.get("phone") or t.get("contact:phone") or "", "city": t.get("addr:city",""), "state": state[-2:]}
+    return list(rows.values())
+
+def _overpass_query(q):
     r = None
-    for attempt in range(6):
+    for attempt in range(12):
         ep = MIRRORS[attempt % len(MIRRORS)]
         try:
             r = requests.post(ep, data={"data": q}, headers={"User-Agent": UA}, timeout=330)
             if r.ok and r.headers.get("content-type","").startswith("application/json"): break
             print(f"  {ep} -> {r.status_code}", flush=True)
         except Exception as ex: print(f"  {ep} -> {ex}", flush=True)
-        time.sleep(10)
-    r.raise_for_status()
-    rows = {}
-    for el in r.json()["elements"]:
-        t = el.get("tags", {})
-        cat = classify(t)
-        site = t.get("website") or t.get("contact:website") or ""
-        key = (t.get("name",""), site)
-        rows[key] = {"name": t.get("name",""), "category": cat, "website": site, "osm_email": t.get("email") or t.get("contact:email") or "",
-                     "phone": t.get("phone") or t.get("contact:phone") or "", "city": t.get("addr:city",""), "state": state[-2:]}
-    return list(rows.values())
+        time.sleep(min(90, 10 * (attempt + 1)))
+    if r is None or not r.ok: raise RuntimeError("overpass failed")
+    return r.json()["elements"]
 
 def classify(t):
     s = " ".join(f"{k}={v}" for k,v in t.items()).lower()
@@ -62,30 +64,39 @@ def norm(site):
     if not site.startswith("http"): site = "http://" + site
     p = urllib.parse.urlparse(site); return f"{p.scheme}://{p.netloc}"
 
+def fetch_html(url, deadline=12, cap=600000):
+    t = time.time()
+    with requests.get(url, headers={"User-Agent": UA}, timeout=(5, 6), allow_redirects=True, stream=True) as r:
+        if not r.ok or "text/html" not in r.headers.get("content-type", ""): return None
+        buf = b""
+        for chunk in r.iter_content(16384):
+            buf += chunk
+            if len(buf) > cap or time.time() - t > deadline: break
+        return buf.decode(r.encoding or "utf-8", "ignore")
+
 def site_emails(site):
     base = norm(site)
     if not base: return [], "no_site"
     host = urllib.parse.urlparse(base).netloc.lower().removeprefix("www.")
     rp = urllib.robotparser.RobotFileParser()
     try:
-        rr = requests.get(base + "/robots.txt", headers={"User-Agent": UA}, timeout=8)
-        rp.parse(rr.text.splitlines() if rr.ok else [])
+        rr = requests.get(base + "/robots.txt", headers={"User-Agent": UA}, timeout=(5, 5))
+        rp.parse(rr.text.splitlines()[:2000] if rr.ok else [])
     except Exception: rp.parse([])
     found, src = {}, ""
     for pth in PAGES:
         url = base + pth
         if not rp.can_fetch(UA, url): continue
         try:
-            r = requests.get(url, headers={"User-Agent": UA}, timeout=10, allow_redirects=True)
+            html = fetch_html(url)
         except Exception: continue
-        if not r.ok or "text/html" not in r.headers.get("content-type",""): continue
-        html = r.text[:600000]
+        if html is None: continue
         if NOHARVEST.search(html): return [], "no_harvest_notice"
         for e in set(EMAIL_RE.findall(html.replace("%40","@"))):
             e = e.strip(".").lower(); lp, dom = e.split("@",1)
             if e.endswith(BAD_EXT) or any(b in lp for b in BAD_LOCAL) or len(e) > 80: continue
             found.setdefault(e, url)
-        time.sleep(0.5)
+        time.sleep(0.3)
     # prefer addresses on the business's own domain
     def ok_dom(d):
         d = d.removeprefix("www.")
@@ -103,7 +114,12 @@ def has_mx(dom):
 
 def main(states):
     for st in states:
-        t0 = time.time(); biz = overpass(st)
+        out_fn = os.path.join(OUT, f"contacts_{st}.csv")
+        if os.path.exists(out_fn) and os.path.getsize(out_fn) > 100: print(f"{st}: already done", flush=True); continue
+        t0 = time.time()
+        try: biz = overpass(st)
+        except Exception as ex:
+            print(f"{st}: FAILED {ex}", flush=True); open(os.path.join(OUT, "failed_states.txt"), "a").write(st + "\n"); continue
         print(f"{st}: {len(biz)} businesses from OSM ({time.time()-t0:.0f}s)", flush=True)
         rows, stats = [], {}
         def work(b):
