@@ -25,8 +25,8 @@ def greet(name):
         return "Dr. " + last.strip(".").title()
     return ""
 with open("queue.csv", "w", newline="") as fh:
-    w = csv.DictWriter(fh, fieldnames=["email","first_name","practice","finding","category"]); w.writeheader()
-    for r in out: w.writerow({"email": r["email"], "first_name": greet(r["name"]), "practice": r["name"], "finding": "", "category": r["category"]})
+    w = csv.DictWriter(fh, fieldnames=["email","first_name","practice","finding","category","source"]); w.writeheader()
+    for r in out: w.writerow({"email": r["email"], "first_name": greet(r["name"]), "practice": r["name"], "finding": "", "category": r["category"], "source": r["source"]})
 cats = {}
 for r in out: cats[r["category"]] = cats.get(r["category"], 0) + 1
 print("queue", len(out), "businesses", len(per), cats)

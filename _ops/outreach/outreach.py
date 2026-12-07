@@ -9,7 +9,7 @@ Usage:
   python3 outreach.py run   contacts.csv [--limit N] [--live] [--from-alias]
 contacts.csv columns: email,first_name,practice,finding  (finding may be blank)
 """
-import csv, os, random, sys, time, datetime, imaplib, smtplib
+import csv, os, random, re, sys, time, datetime, imaplib, smtplib
 from email.message import EmailMessage
 from email.utils import formatdate, make_msgid, formataddr
 sys.path.insert(0, "/Users/austinkluis/Desktop/TULSA_SURGICAL_ARTS copy/ATLAS_WORKSPACE_2026-08-18")
@@ -19,6 +19,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 TEMPLATE = os.path.join(HERE, "email_v1.txt")
 SUPP = os.path.join(HERE, "suppression.txt")
 LOG = os.path.join(HERE, "sent_log.csv")
+BOUNCED = os.path.join(HERE, "bounced.txt")
 HARD_CAP, DEFAULT_CAP = 1500, 300
 RAMP = [300, 500, 750, 1000]  # new-sender warm-up, then the 1,000/day goal
 ALIAS = "founder@atlas-authority.com"
@@ -51,13 +52,45 @@ def sent_today():
     d = datetime.date.today().isoformat()
     return sum(1 for r in csv.DictReader(open(LOG)) if r["ts"].startswith(d))
 
-def replied_domains(user, pw, domains):
+def replied_domains(user, pw, keys):
+    """One pass over INBOX senders since the campaign began; match exact address or domain locally."""
+    from email.utils import parseaddr
     M = imaplib.IMAP4_SSL("imap.gmail.com", 993); M.login(user, pw); M.select("INBOX", readonly=True)
-    hit = set()
-    for d in domains:
-        typ, data = M.search(None, 'FROM', '"%s"' % (d if "@" in d else "@" + d))
-        if typ == "OK" and data[0].split(): hit.add(d)
-    M.logout(); return hit
+    t, d = M.search(None, 'SINCE', '07-Dec-2026')
+    senders = set()
+    ids = d[0].split()
+    for k in range(0, len(ids), 200):
+        t, x = M.fetch(b",".join(ids[k:k+200]), "(BODY.PEEK[HEADER.FIELDS (FROM)])")
+        for part in x:
+            if isinstance(part, tuple):
+                a = parseaddr(part[1].decode("utf-8", "ignore").split(":", 1)[-1].strip())[1].lower()
+                if "@" in a: senders.add(a); senders.add(a.split("@")[1])
+    M.logout()
+    return {k for k in keys if k in senders}
+
+def ingest_bounces(user, pw):
+    """Read today's bounce notices, add bounced addresses to suppression.txt and mark them in bounced.txt."""
+    import email as _email
+    sent = {r["email"].lower() for r in csv.DictReader(open(LOG))} if os.path.exists(LOG) else set()
+    M = imaplib.IMAP4_SSL("imap.gmail.com", 993); M.login(user, pw); M.select('"[Gmail]/All Mail"', readonly=True)
+    t, d = M.search(None, 'SINCE', datetime.date.today().strftime("%d-%b-%Y"), 'OR', 'FROM', 'mailer-daemon', 'FROM', 'postmaster')
+    found = set()
+    for mid in d[0].split():
+        t, x = M.fetch(mid, "(RFC822)"); raw = x[0][1].decode("utf-8", "ignore").lower()
+        for e in set(re.findall(r"[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}", raw)):
+            if e in sent: found.add(e)
+    M.logout()
+    old = set(open(BOUNCED).read().split()) if os.path.exists(BOUNCED) else set()
+    new = found - old
+    if new:
+        open(BOUNCED, "a").write("".join(e + "\n" for e in new)); open(SUPP, "a").write("".join(e + "\n" for e in new))
+    return len(new)
+
+def bounce_rate(window=200):
+    rows = [r for r in csv.DictReader(open(LOG)) if r["status"] == "sent" and r["ts"] >= "2026-12-07T16:20"][-window:]  # since SMTP verification went in
+    if len(rows) < 40: return 0.0
+    b = set(open(BOUNCED).read().split()) if os.path.exists(BOUNCED) else set()
+    return sum(1 for r in rows if r["email"].lower() in b) / max(len(rows), 1)
 
 def build(user, to, subject, body, use_alias):
     m = EmailMessage()
@@ -104,8 +137,23 @@ def main():
         return e if d in FREE else d
     keys = {key(r["email"]) for r in todo}
     rep = replied_domains(user, pw, keys) if keys else set()
-    todo = [r for r in todo if key(r["email"]) not in rep][:max(cap, 0)]
-    print("eligible=%d replied_domains=%d sending=%d live=%s" % (len(rows), len(rep), len(todo), live))
+    todo = [r for r in todo if key(r["email"]) not in rep]
+    if "--today-cap" in sys.argv:   # owner override for today only, still under Google's per-user limits
+        cap = min(int(sys.argv[sys.argv.index("--today-cap") + 1]), HARD_CAP) - sent_today()
+    print("eligible=%d replied_domains=%d candidates=%d cap_left=%d live=%s" % (len(rows), len(rep), len(todo), cap, live), flush=True)
+    import verify
+    def deliverable(r, status):
+        if status == "valid": return True
+        # catch-all domains only when the address was found live on the practice's own site and is a role inbox
+        return status == "catchall" and r.get("source", "") not in ("fsq", "osm", "") and bool(re.match(ROLE, r["email"]))
+    ROLE = r"^(info|office|contact|hello|frontdesk|admin|reception|appointments|marketing|team|practice)@"
+    sendable, i = [], 0
+    while i < len(todo) and len(sendable) < max(cap, 0):
+        chunk = todo[i:i+60]; i += 60
+        res = verify.verify_many([r["email"].strip().lower() for r in chunk])
+        sendable += [r for r in chunk if deliverable(r, res[r["email"].strip().lower()])]
+    todo = sendable[:max(cap, 0)]
+    print("verified sendable=%d (checked %d)" % (len(todo), min(i, len(rows))), flush=True)
     new = not os.path.exists(LOG)
     with open(LOG, "a", newline="") as fh:
         w = csv.writer(fh)
@@ -117,7 +165,12 @@ def main():
                 except Exception as ex: st = "error:%s" % ex; print(st); 
                 w.writerow([datetime.datetime.now().isoformat(), r["email"], r.get("practice", ""), st]); fh.flush()
                 if "421" in st or "550" in st: print("Google throttled; stopping."); break
-                time.sleep(random.uniform(25, 60))
+                if i % 50 == 0:
+                    b = ingest_bounces(user, pw)
+                    rate = bounce_rate()
+                    print("progress %d sent, bounce rate last 200 = %.1f%% (+%d new bounces)" % (i, rate * 100, b), flush=True)
+                    if rate > 0.03: print("Bounce rate above 3%; stopping to protect the domain."); break
+                time.sleep(random.uniform(14, 30))
             else:
                 print("DRY %d %s" % (i, r["email"]))
 if __name__ == "__main__":
