@@ -52,7 +52,7 @@ jobs:
           if [ -n "${{ vars.AWS_DISTRIBUTION_ID }}" ]; then
             aws cloudfront create-invalidation \
               --distribution-id "${{ vars.AWS_DISTRIBUTION_ID }}" \
-              --paths "/command/*" "/index.html"
+              --paths "/command/*" "/index.html" "/privacy.html" "/terms.html"
           else
             echo "AWS_DISTRIBUTION_ID unset — skipping invalidation (caches are short anyway)"
           fi
