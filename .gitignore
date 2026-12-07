@@ -4,3 +4,6 @@ DEPLOY.md
 _ops/site/qa/shots/
 __pycache__/
 .pytest_cache/
+
+_ops/outreach/harvest/out/
+_ops/outreach/sent_log.csv
