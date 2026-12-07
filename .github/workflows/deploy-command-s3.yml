@@ -44,7 +44,7 @@ jobs:
           aws s3 sync . "s3://${{ vars.AWS_SITE_BUCKET }}" \
             --delete \
             --exclude ".git/*" --exclude ".github/*" \
-            --exclude "CLAUDE.md" --exclude "*.mjs" \
+            --exclude "CLAUDE.md" --exclude "*.mjs" --exclude "_ops/*" \
             --exclude "command/map/tiles/*" --exclude "command/map/assets/fonts/*"
       - name: invalidate the door + console shell
         if: steps.armed.outputs.armed == 'true'
@@ -52,7 +52,7 @@ jobs:
           if [ -n "${{ vars.AWS_DISTRIBUTION_ID }}" ]; then
             aws cloudfront create-invalidation \
               --distribution-id "${{ vars.AWS_DISTRIBUTION_ID }}" \
-              --paths "/command/*" "/index.html" "/privacy.html" "/terms.html"
+              --paths "/command/*" "/" "/index.html" "/privacy.html" "/terms.html" "/sitemap.xml" "/robots.txt" "/llms.txt" "/assets/*" "/results/*" "/thanks/*" "/interest-error/*" "/plastic-surgery/*" "/med-spa/*" "/dental/*" "/chiropractic/*" "/law-firms/*" "/family-entertainment/*" "/private-equity/*"
           else
             echo "AWS_DISTRIBUTION_ID unset — skipping invalidation (caches are short anyway)"
           fi

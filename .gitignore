@@ -1,2 +1,6 @@
 DEPLOY.md
 .DS_Store
+
+_ops/site/qa/shots/
+__pycache__/
+.pytest_cache/
