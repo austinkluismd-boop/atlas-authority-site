@@ -28,7 +28,7 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0}
 <p class="home"><a href="/">&larr; Atlas Authority</a></p>
 <p class="kicker">Atlas Authority&trade;</p>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective 30 August 2026 &middot; Contact: <a href="mailto:austinkluismd@gmail.com">austinkluismd@gmail.com</a></p>
+<p class="meta">Effective 30 August 2026; Jarvis Omega section added 6 December 2026 &middot; Contact: <a href="mailto:austinkluismd@gmail.com">austinkluismd@gmail.com</a></p>
 
 <p>Atlas Authority (&ldquo;we&rdquo;) operates a practice-operations platform for medical
 practices: website operations, measurement, and social-media management. This policy
@@ -72,10 +72,43 @@ to provide the connected practice&rsquo;s own dashboards and publishing features
 transferred to third parties except as necessary to operate the platform or as required by
 law, and is never used for advertising.</p>
 
+<h2 id="jarvis-omega">Jarvis Omega</h2>
+<p>Jarvis Omega is a private assistant that runs on the owner&rsquo;s own computer. It
+signs in only to the owner&rsquo;s own Google account, with that account holder&rsquo;s
+consent, and checks the account&rsquo;s email address (to confirm it is that account) and its
+storage details.</p>
+<p><b>What it does with Google data.</b> When the owner asks, or on a schedule the owner
+sets (for example an hourly check of new mail), it reads Gmail messages and attachments;
+labels, archives, trashes, forwards, drafts and sends messages; and creates and deletes
+Gmail filters. It reads Google Calendar and creates events. It searches and reads Google
+Drive files. The access it holds is broader than this (full Gmail, Calendar and Drive
+scopes); it uses only what is listed here.</p>
+<p><b>Where the data goes.</b> Since 4 December 2026, Google data is processed on that
+computer by an on-device AI model. Before that date, Jarvis Omega used hosted AI models
+(Anthropic&rsquo;s Claude), and Google data needed for a request was sent to that provider
+to answer it. Google data is not sold, not used for advertising, and not shared with
+anyone except where the owner directs it, including AI assistants the owner chooses to
+use. It is not used to develop, improve or train generalized artificial-intelligence or
+machine-learning models; no model is trained on it. Jarvis Omega does keep a record of
+which of its own tools worked, to choose tools better.</p>
+<p><b>Storage, retention and deletion.</b> The long-lived Google credential (a refresh
+token) is held in the computer&rsquo;s system keychain; short-lived access tokens are kept
+in memory only. Copies of Google data Jarvis Omega has read stay on that computer, on an
+encrypted disk: in its memory database, its conversation history, its action log and any attachments it
+saved.
+They are kept until the owner deletes them, and are deleted within 30 days of a request
+to the address above. Access can be revoked at any time in Google Account &rarr; Security
+&rarr; Third-party access, which also stops all further access.</p>
+<p>Jarvis Omega&rsquo;s use and transfer of information received from Google APIs
+adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google
+API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
 <h2>Storage and protection</h2>
 <p>OAuth tokens are stored server-side in an access-controlled vault, encrypted at rest,
 and are never exposed to browsers, logs, or third parties. Access to platform
-infrastructure is restricted to the platform operator.</p>
+infrastructure is restricted to the platform operator. Jarvis Omega is the exception: it keeps its Google credential on the
+owner&rsquo;s computer, as described in its section above.</p>
 
 <h2 id="data-deletion">Data deletion</h2>
 <div class="card">
