@@ -21,3 +21,6 @@ Every figure Atlas publishes carries its window and source. Fees are flat and ne
 - Fixed: build fee plus flat monthly fee.
 - Prove-it: small start fee; the larger fee is due only if day-60 metrics agreed in writing are met.
 - Request an audit: https://www.atlas-authority.com/#interest
+
+## Full text
+- Every public page as plain text: https://www.atlas-authority.com/llms-full.txt

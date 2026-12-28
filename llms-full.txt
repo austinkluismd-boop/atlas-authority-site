@@ -1,0 +1,1049 @@
+# Atlas Authority - full text of every public page
+
+> The words of each page in https://www.atlas-authority.com/sitemap.xml, in the sitemap's order. Short index: https://www.atlas-authority.com/llms.txt
+
+## Atlas Authority™ — Be the answer on Google and AI search
+URL: https://www.atlas-authority.com/
+
+Physician Authority Infrastructure
+
+### Physicians build authority.
+
+Atlas carries it.
+
+The authority, attribution & growth operating system for practices — medical, dental, aesthetic, legal — and the local businesses that compete on trust.
+
+Atlas Authority is the infrastructure that faithfully carries physician authority into the digital world — it observes every surface where patients discover you, executes improvements under your approval, measures what each change actually did, and compounds what it learns.
+
+Request a free audit
+See the results
+
+The Problem
+
+#### How patients find you has changed. Permanently.
+
+For two decades, a practice’s digital presence meant a website and a Google ranking. That world is gone. A prospective patient now moves through AI assistants that recommend specific practices by name, search pages that answer the question before a single click, map results, review platforms, and short-form video — and every one of those systems forms its own machine judgment about who you are.
+
+Benchmarked
+1 in 3
+U.S. adults have used AI chatbots for health information and advice.
+KFF Health Information & Trust tracking poll
+
+Benchmarked
+~900M
+People using ChatGPT every week, worldwide.
+Company-reported, 2026
+
+Benchmarked
+15%→8%
+Users click a traditional result roughly half as often when an AI summary answers first.
+Pew Research Center, July 2025
+
+Benchmarked
+Majority
+Of Google searches now end without a single click to any website.
+Zero-click analyses
+
+“The underlying authority is not deficient.
+
+Its digital representation is.”
+
+Decades of training, thousands of cases, board certification, the respect of your peers — the authority is real. What search and AI systems reward is a complete, consistent, machine-readable corroboration of that authority, maintained continuously across every surface. They cannot reward what they cannot verify. Most practices do not have a visibility problem; they have incomplete entity corroboration — and no instrument that can even see it, let alone fix it and prove the fix worked.
+
+Measured, Not Claimed
+
+#### Oklahoma Surgical Arts: Google clicks 3.4× year over year.
+
+Atlas rebuilt the practice’s web presence and went live on August 21, 2026. No paid ads were run by Atlas. Every figure below is Google’s own count, with its window.
+
+Measured 111→381 Google Search clicks in 28 days, year over year (+243%). Nov 8 – Dec 5, 2025 vs Nov 7 – Dec 4, 2026 · Search Console
+
+Measured 29× Google Search impressions, same windows (1,935 → 56,522). Search Console
+
+Measured 154→991 Searches where the site averages a top-10 position. 28 days before launch vs 28 days to Nov 28, 2026
+
+Measured 27→890 Pages Google showed in results (language versions included). Oct 12–Nov 8, 2025 vs Oct 11–Nov 7, 2026
+
+Measured 7.6× Google Business Profile views (174 → 1,315 a month). June vs October 2026 · Google’s Performance report
+
+Measured 6.9× Website clicks from the Business Profile (8 → 55 a month). June vs October 2026
+
+Against the 28 days before launch (Jul 24 – Aug 20, 2026), clicks rose from 229 to 381 and impressions from 8,779 to 56,522. At the larger, established Tulsa Surgical Arts, impressions rose +42% year over year while clicks held (-2%).
+
+Before/after comparisons are not a controlled trial: search demand, seasonality and the practice’s own activity also move these numbers, and clicks at OSA were already rising before launch. That is why Atlas reports windows and sources and never a bare multiple. Read the full case study →
+
+The Platform
+
+#### Built the way medicine works.
+
+Atlas was built by a practicing surgeon to address this the way medicine addresses anything serious: baseline first, intervene deliberately, measure honestly, keep the record.
+
+01
+
+##### Diagnose
+
+An 86-variable baseline across every discovery surface — frozen before anything changes.
+
+02
+
+##### Build
+
+Improvements executed under named human approval; every change dated and written down before it happens.
+
+03
+
+##### Measure
+
+A causal engine grades what each change actually did — and refuses to claim what the data cannot support.
+
+04
+
+##### Compound
+
+Every measured intervention joins a permanent memory that makes the next action smarter.
+
+Digital discovery behaves as layered infrastructure — technical foundation, entity corroboration, content depth, local presence, reputation, AI accessibility. The weakest layer binds the others. Atlas exists to find the constraint, fix it, and prove the fix moved the number.
+
+What We Build and Run
+
+#### Your whole back end, rebuilt and run every day.
+
+One engagement replaces the stack of vendors most practices pay separately. Atlas rebuilds the foundation first, then the engine keeps working on it — with a named person approving anything that touches your live presence.
+
+##### Website rebuild
+
+A fast, modern, accessible site designed for patients and for machines: clean structure, schema, multilingual twins where they pay.
+
+##### Autonomous engine
+
+Daily sensing of search, maps, reviews and AI answers; drafts, repairs and publishes under the rules you approve.
+
+##### SEO, AIO & GEO
+
+Rank in Google, get cited in AI Overviews, ChatGPT, Perplexity and Gemini: entity data, answer pages, llms.txt, crawler access.
+
+##### Local & reviews
+
+Business Profile categories, listings consistency, map-pack grid tracking and a review program that follows platform rules.
+
+##### CRM, ads & social
+
+CRM connection and lead routing, ad and pixel tracking with consent, and social and video feeds that feed search.
+
+##### Closed-loop attribution
+
+Where your EMR or CRM exposes an API, read-only links tie an inquiry to a consult and a case, so the report ends in revenue, not traffic.
+
+Who It’s For
+
+#### Built in a surgical practice. Built for any business people choose by trust.
+
+##### Plastic & cosmetic surgery
+
+Procedure pages, before-and-after galleries and AI answers that name your surgeons.
+
+##### Med spas & aesthetics
+
+Treatment pages, local ranking and repeat-visit programs for injectables and devices.
+
+##### Dentistry & orthodontics
+
+New-patient search for general, cosmetic and implant dentistry, aligners and braces.
+
+##### Chiropractic
+
+Map-pack ranking, condition pages and review programs for chiropractic clinics.
+
+##### Law firms
+
+Practice-area pages, attorney entities and local search that stay within the bar’s advertising rules.
+
+##### Indoor playgrounds & family venues
+
+Birthday-party bookings, rainy-day searches and map ranking for family venues.
+
+##### Private equity & groups
+
+One engine across a portfolio: same baseline, same ledger, comparable results.
+
+The Discipline
+
+#### Detect. Investigate. Adjudicate. Approve.
+
+Automated rules detect. AI investigates why. A statistics engine decides whether it worked. A named human approves anything that touches your live presence. That division of labor is enforced by the code — not by a policy document.
+
+##### The Intervention Ledger
+
+Every change is written down before it happens — what, when, what it cost, and a pre-declared prediction of its effect. The record is append-only and tamper-evident: your practice’s digital history becomes an asset no one can rewrite.
+
+##### The Causal Engine
+
+When something changes, Atlas compares what happened against what the data says would have happened anyway — the interrupted time-series method family used in clinical-policy research. “Definitely caused” is not in its vocabulary; refusing to estimate is a feature.
+
+##### Always-On Sentinels
+
+Fourteen deterministic rules watch the panel daily — search clicks, map share, ratings, calls, site speed, AI-crawler access, uptime, SSL. Firings are logged, investigated, and dispositioned — not emailed into a void.
+
+##### The Monthly Close
+
+Business outcomes reconcile into a signed report with attribution confidence stated on every line — deterministic above documented, with the unattributed remainder reported, never allocated. Both parties sign.
+
+An absence is recorded as an absence, never a silent zero. Atlas never fakes real-time.
+
+Counted, Not Claimed
+
+#### The platform, by the numbers.
+
+86 Tracked variables
+
+24 Data sources
+
+16 AI engines monitored
+
+11 AI crawlers checked daily
+
+14 Always-on alert rules
+
+06:30 Daily capture, every day
+
+62/62 engine tests green, including a known-answer simulation lab · 16/16 integrity sentinels · 226/226 site-platform verification checks · 2 adversarial red-team rounds — every finding fixed and locked as a regression test.
+
+Platform figures are counted from the shipped configuration, code, and test batteries of the Atlas engine, August 2026. Every number Atlas shows a practice carries an evidence label — Measured · Modeled · Benchmarked · Proposed · To Be Validated — and results are reported favorable or not.
+
+The software can be copied. The longitudinal intervention dataset cannot.
+
+By Construction
+
+#### Patients never enter the system.
+
+##### Two separate data planes
+
+Marketing measurement lives in one store; business outcomes live in another. The boundary is structural — enforced by the architecture, not by a promise.
+
+##### No patient identity
+
+The import mapping has no field for names, birthdates, or addresses — they are never read. Phone and email become one-way salted codes at the instant of import.
+
+##### No third-party tags
+
+A permanent structural rule, not a preference. Analytics run self-hosted on infrastructure the practice controls; IP addresses are not stored.
+
+How Engagement Works
+
+#### Pay for proof, not promises.
+
+Every engagement starts with a free audit and a written baseline. Then you choose how to pay.
+
+A
+
+##### Fixed
+
+One build fee for the rebuild and engine setup, then a flat monthly fee. Predictable, and below what most practices pay a specialist agency.
+
+B
+
+##### Prove-it
+
+A small start fee. The larger fee is due only if the day-60 metrics we agree in writing are met. If they are not, you owe nothing more.
+
+Fees are flat, set in advance and never a percentage of your professional fees or tied to the number of patients or clients you see.
+
+Questions
+
+#### What practices ask first.
+
+What is Atlas Authority?
+
+Atlas Authority is a growth engine for medical, dental and aesthetic practices and other trust-driven local businesses. It rebuilds the website, then runs an autonomous engine that publishes and repairs content, structured data, listings and AI-search signals every day, and measures what each change did against a frozen baseline.
+
+How is Atlas different from an SEO or marketing agency?
+
+An agency sells hours and a monthly report. Atlas is software that works daily: every change is written to a ledger before it ships, results are graded against a baseline frozen before work starts, and a figure is labelled measured only when it comes straight from Google, the practice's own systems or the engine's instruments.
+
+What results has Atlas produced?
+
+At Oklahoma Surgical Arts, Google Search clicks were 381 in the 28 days to December 4, 2026, against 111 in the same 28 days a year earlier (3.4×); impressions rose from 1,935 to 56,522. Atlas ran no paid ads. The full case study, with windows and sources, is at https://www.atlas-authority.com/results/oklahoma-surgical-arts/.
+
+What does Atlas build and run?
+
+A redesigned, fast website; SEO, AI-answer (AIO) and generative-engine (GEO) optimisation; Google Business Profile and directory work; review and social programs; CRM connection; paid-ad tracking; and, where the EMR or CRM vendor exposes an API, read-only links that tie an inquiry to a consult and a procedure.
+
+Does Atlas touch patient or client data?
+
+Marketing measurement never needs identities. Where an EMR or CRM link is used, it reads counts by stage, not records, and anything that would identify a person stays inside the practice's own systems.
+
+How is Atlas priced?
+
+Two ways: a fixed build fee plus a flat monthly fee, or a prove-it start in which the larger fee is due only after the day-60 metrics agreed in writing are met. Fees are flat. Atlas never takes a percentage of a practice's or firm's professional fees.
+
+Who is Atlas for?
+
+Plastic and cosmetic surgeons, med spas, dentists, orthodontists, chiropractors, law firms, indoor playgrounds and family venues, and private-equity groups that own several of them.
+
+How fast does it work?
+
+The rebuild and baseline come first, typically within weeks. Indexing and impressions usually move before clicks do: at Oklahoma Surgical Arts, impressions per day rose from 265 in July to 1,203 in September, and clicks per day from 8.1 in July to 11.7 in November. Each engagement sets its own day-60 metrics in writing before work starts.
+
+Founder-Direct
+
+#### Architected and built by a practicing surgeon.
+
+Austin M. Kluis, MD — Founder & Platform Architect. Atlas is run the way its founder practices medicine: baseline first, deliberate intervention, results reported favorable or not.
+
+##### Request your free audit
+
+drkluis@atlas-authority.com — read and answered by the founder, same day.
+
+## Oklahoma Surgical Arts case study: Google clicks 3.4× | Atlas Authority™
+URL: https://www.atlas-authority.com/results/oklahoma-surgical-arts/
+
+Atlas Authority / Results / Oklahoma Surgical Arts
+
+Case study · cosmetic surgery · Oklahoma City
+
+### Oklahoma Surgical Arts: Google clicks 3.4× year over year.
+
+Atlas rebuilt the practice’s web presence and put it on the Atlas engine on August 21, 2026. Atlas ran no paid ads. This page shows what Google’s own instruments recorded, with every window stated, and what the numbers cannot tell you.
+
+#### The headline numbers
+
+111→381 Google Search clicks in 28 days (+243%). Nov 8 – Dec 5, 2025 vs Nov 7 – Dec 4, 2026
+
+1,935→56,522 Google Search impressions, same windows (29×). Search Console, final data
+
+154→991 Searches where the site averages a top-10 position. 28 days before launch vs 28 days to Nov 28, 2026
+
+27→890 Pages Google showed in results, language versions included. Oct 12–Nov 8, 2025 vs Oct 11–Nov 7, 2026
+
+92→519 URLs indexed by Google (92 of 144 inspected before launch; 519 of 534 in November). URL Inspection, before launch vs Nov 2026
+
+7.6× / 6.9× Business Profile views (174→1,315) and website clicks from it (8→55) a month. June vs October 2026, Google’s Performance report
+
+#### Clicks per day, by month
+
+Google Search clicks per day for oklahomasurgicalarts.com. Gold bars are full months after launch.
+
+#### Impressions per day, by month
+
+MonthClicks / dayImpressions / day
+
+Oct ’255.250
+
+Nov3.659
+
+Dec3.4103
+
+Jan ’265.0186
+
+Feb4.9188
+
+Mar6.0239
+
+Apr5.6230
+
+May5.2236
+
+Jun6.3274
+
+Jul8.1265
+
+Aug8.4439
+
+Sep8.51,203
+
+Oct11.31,568
+
+Nov11.71,775
+
+Search Console date dimension, final data, averaged over the days Google returned (a few September and October days are missing from the export and are left out, not counted as zero).
+
+#### What Atlas did
+
+- Rebuilt the site: procedure, surgeon and answer pages, with Spanish and Vietnamese versions, structured data and a fast, accessible build.
+
+- Consolidated legacy domains so their history pointed at one site.
+
+- Corrected the Google Business Profile category and listing details, and began map-grid tracking.
+
+- Opened the site to AI crawlers and published answer pages the major AI engines can cite.
+
+- Ran the engine daily: every change written to a ledger first, every result graded against the frozen baseline.
+
+#### What these numbers cannot tell you
+
+This is a before/after comparison, not a controlled trial. Search demand, seasonality, the practice’s own marketing and Google’s changes all move these figures. Clicks at OSA were already rising before launch (from 3.6 a day in November 2025 to 8.1 in July 2026), so the year-over-year multiple includes growth that predates Atlas. Against the 28 days just before launch (Jul 24 – Aug 20, 2026), clicks rose from 229 to 381 (+66%) and impressions from 8,779 to 56,522.
+
+Impressions grew much faster than clicks, partly because Google now answers more searches on the results page itself. That is why Atlas also tracks map position, AI-answer citations and, where systems allow, consultations and cases.
+
+For comparison, at the larger and long-established Tulsa Surgical Arts, impressions rose +42% year over year in the same 28 days while clicks held (3,059 → 2,986).
+
+#### Request your free audit
+
+A written baseline of where you stand in Google, the map and AI answers, and what we would change first.
+
+## AI search and SEO for plastic and cosmetic surgeons | Atlas Authority™
+URL: https://www.atlas-authority.com/plastic-surgery/
+
+Atlas Authority / Industries / Plastic & cosmetic surgery
+
+Plastic & cosmetic surgery
+
+### Be the surgeon AI search recommends.
+
+Cosmetic patients research for weeks before they book. They compare galleries, read reviews, ask ChatGPT who is best in their city, and check whether the surgeon is board certified. Atlas was built inside a cosmetic surgery practice, and this is the field where its results are measured.
+
+Request a free audit See measured results
+
+#### How people find you now
+
+- Procedure-plus-city searches (“breast augmentation tulsa”) and the map pack that sits above them.
+
+- AI answers to “best plastic surgeon in…”, which name a few practices and cite a few pages.
+
+- Galleries, reviews and short video, which decide whether a search becomes a consultation.
+
+#### What Atlas builds and runs for you
+
+- A procedure page for every operation you perform, written to answer what patients ask before they call, in English and Spanish where it pays.
+
+- Gallery pages patients can filter and machines can read, with consent handled before anything is published.
+
+- Surgeon entity work: board-certification facts, credentials and profiles that AI systems can verify and cite.
+
+- Map-pack grid tracking across your city, Business Profile category work, and a review program that follows Google’s rules.
+
+- Where your EMR or CRM vendor offers an API, read-only counts that link a page to a consult and a booked case.
+
+Every change is written to a ledger before it ships and graded against a baseline frozen before work starts. A number is called measured only when it comes straight from Google, your own systems or the engine’s instruments.
+
+#### The rules we build around
+
+Board-certification claims follow your state’s advertising rules and name the certifying board exactly. Before-and-after photos need written consent and are never retouched. Fees are flat; Atlas never takes a percentage of surgical fees or a fee per patient.
+
+#### Measured at a cosmetic surgery practice
+
+3.4× Google Search clicks, year over year (111 → 381). Oklahoma Surgical Arts · 28 days to Dec 4, 2026
+
+29× Google Search impressions, same windows. Search Console
+
+154→991 Searches averaging a top-10 position. 28 days before launch vs 28 days to Nov 28
+
+Before/after figures, not a controlled trial. Full case study, windows and caveats →
+
+#### Questions
+
+Can you get my practice named in ChatGPT and Google AI Overviews?
+
+No one controls what an AI system says, but its sources can be shaped: complete procedure pages, verifiable surgeon credentials, consistent listings and pages that answer the question directly. Atlas tracks how often your practice is named and cited across the major AI engines and reports the change.
+
+Will you rebuild my website?
+
+Yes. The rebuild is the first phase: a fast, modern site with procedure pages, galleries and structured data, built so the engine can keep improving it afterwards.
+
+What results can I expect?
+
+At Oklahoma Surgical Arts, Google Search clicks were 3.4× the same 28 days a year earlier and impressions 29×. Results vary by market and starting point, so every engagement sets its own day-60 metrics in writing first.
+
+#### Request your free audit
+
+A written baseline of where you stand in Google, the map and AI answers, and what we would change first.
+
+## SEO and AI search for med spas and aesthetic clinics | Atlas Authority™
+URL: https://www.atlas-authority.com/med-spa/
+
+Atlas Authority / Industries / Med spas & aesthetics
+
+Med spas & aesthetics
+
+### Fill the treatment calendar from search.
+
+Med spa patients search by treatment and by neighborhood, and most of them come back. Atlas builds the pages and local signals that win the first visit and the CRM and review loop that brings the patient back.
+
+Request a free audit See measured results
+
+#### How people find you now
+
+- Treatment-plus-neighborhood searches for injectables, lasers, body contouring and weight loss.
+
+- Map results ranked by category, proximity and reviews.
+
+- Instagram, TikTok and YouTube, which now feed search results and AI answers.
+
+#### What Atlas builds and runs for you
+
+- A page per treatment and device, with pricing ranges where you choose to publish them.
+
+- Local ranking work across every location, with grid tracking so you see each block of your market.
+
+- Claims review for prescription medicines and devices, so nothing goes live that your medical director has not approved.
+
+- CRM and booking-system connection, with consent captured before any text message is sent.
+
+- Social and video feeds that publish to your site as well as to the platforms.
+
+Every change is written to a ledger before it ships and graded against a baseline frozen before work starts. A number is called measured only when it comes straight from Google, your own systems or the engine’s instruments.
+
+#### The rules we build around
+
+Claims about prescription drugs and devices stay within their approved labels and are reviewed by a licensed person before they publish. Text marketing waits for written consent. Fees are flat.
+
+#### Measured at a cosmetic surgery practice
+
+3.4× Google Search clicks, year over year (111 → 381). Oklahoma Surgical Arts · 28 days to Dec 4, 2026
+
+29× Google Search impressions, same windows. Search Console
+
+154→991 Searches averaging a top-10 position. 28 days before launch vs 28 days to Nov 28
+
+Before/after figures, not a controlled trial. Full case study, windows and caveats →
+
+#### Questions
+
+Do you handle multiple locations?
+
+Yes. Each location gets its own pages, listings and grid tracking, and the reporting rolls up by location and in total.
+
+Can you write about semaglutide and other prescription treatments?
+
+Yes, with a licensed reviewer in the loop: pages about prescription medicines are held until a person you name approves the claims.
+
+Will this replace my booking software?
+
+No. Atlas connects to the booking system and CRM you already use, where they offer an API.
+
+#### Request your free audit
+
+A written baseline of where you stand in Google, the map and AI answers, and what we would change first.
+
+## SEO and AI search for dentists and orthodontists | Atlas Authority™
+URL: https://www.atlas-authority.com/dental/
+
+Atlas Authority / Industries / Dentistry & orthodontics
+
+Dentistry & orthodontics
+
+### Win the “dentist near me” moment.
+
+A new dental patient usually decides from a phone: a map result, a star rating and a page that answers whether you take their insurance or do implants, aligners or emergencies. Orthodontic families compare longer. Atlas builds for both.
+
+Request a free audit See measured results
+
+#### How people find you now
+
+- “Near me” and emergency searches, where the map pack takes most of the clicks.
+
+- Service searches for implants, veneers, aligners and braces, and AI answers comparing them.
+
+- Insurance and payment questions, which decide the call.
+
+#### What Atlas builds and runs for you
+
+- Service pages for each treatment and each insurance or payment question patients ask.
+
+- Business Profile work for every location and provider, with grid tracking.
+
+- A review program and answer pages that AI systems can cite.
+
+- Practice-management and CRM connection where the vendor allows it, to count new-patient appointments by source.
+
+- For orthodontists: treatment-length, cost and aligner-versus-braces pages built for parents.
+
+Every change is written to a ledger before it ships and graded against a baseline frozen before work starts. A number is called measured only when it comes straight from Google, your own systems or the engine’s instruments.
+
+#### The rules we build around
+
+Specialty and “specialist” wording follows your state dental board’s advertising rules. Fees are flat and never a percentage of production or a fee per new patient, which many states treat as fee-splitting.
+
+#### Measured at a cosmetic surgery practice
+
+3.4× Google Search clicks, year over year (111 → 381). Oklahoma Surgical Arts · 28 days to Dec 4, 2026
+
+29× Google Search impressions, same windows. Search Console
+
+154→991 Searches averaging a top-10 position. 28 days before launch vs 28 days to Nov 28
+
+Before/after figures, not a controlled trial. Full case study, windows and caveats →
+
+#### Questions
+
+Do you work with DSOs and group practices?
+
+Yes. Multi-location groups get per-location pages and listings with group-level reporting.
+
+Can you track new patients from the website?
+
+Where your practice-management or CRM vendor offers an API, Atlas reads counts by source and stage, never patient records.
+
+Why do you only charge flat fees?
+
+Because many state boards treat a marketing fee tied to production or to each new patient as fee-splitting. A flat fee keeps the practice on the right side of that line.
+
+#### Request your free audit
+
+A written baseline of where you stand in Google, the map and AI answers, and what we would change first.
+
+## SEO and AI search for chiropractors | Atlas Authority™
+URL: https://www.atlas-authority.com/chiropractic/
+
+Atlas Authority / Industries / Chiropractic
+
+Chiropractic
+
+### Be the first clinic people call.
+
+Most chiropractic patients search when something hurts, choose from the map and call the same day. Ranking in that map, and answering the condition they searched for, decides who gets the visit.
+
+Request a free audit See measured results
+
+#### How people find you now
+
+- “Chiropractor near me” and condition searches such as back pain, sciatica and car-accident injury.
+
+- The map pack, ranked by proximity, category and reviews.
+
+- AI answers that explain a condition and suggest a type of clinician.
+
+#### What Atlas builds and runs for you
+
+- Condition and treatment pages written to answer the question that was searched.
+
+- Business Profile, listings and grid tracking across your service area.
+
+- A review program that follows Google’s rules.
+
+- Booking and CRM connection to count new-patient visits by source.
+
+Every change is written to a ledger before it ships and graded against a baseline frozen before work starts. A number is called measured only when it comes straight from Google, your own systems or the engine’s instruments.
+
+#### The rules we build around
+
+Claims about conditions and outcomes stay within what your board allows. Fees are flat and never per patient.
+
+#### Measured at a cosmetic surgery practice
+
+3.4× Google Search clicks, year over year (111 → 381). Oklahoma Surgical Arts · 28 days to Dec 4, 2026
+
+29× Google Search impressions, same windows. Search Console
+
+154→991 Searches averaging a top-10 position. 28 days before launch vs 28 days to Nov 28
+
+Before/after figures, not a controlled trial. Full case study, windows and caveats →
+
+#### Questions
+
+I only have one location. Is this for me?
+
+Yes. Single-location clinics usually see the clearest effect from map and review work.
+
+Do you run ads?
+
+Atlas can set up and track ads, but most clinics start with the organic and map work because it keeps paying after the spend stops.
+
+How do you measure results?
+
+Against a baseline frozen before work starts: map position across a grid, search impressions and clicks, and calls and bookings where your systems report them.
+
+#### Request your free audit
+
+A written baseline of where you stand in Google, the map and AI answers, and what we would change first.
+
+## SEO and AI search for law firms | Atlas Authority™
+URL: https://www.atlas-authority.com/law-firms/
+
+Atlas Authority / Industries / Law firms
+
+Law firms
+
+### Be the firm AI search cites.
+
+People with a legal problem now ask an AI system before they call a firm, and the answer names a few firms and cites a few pages. Atlas builds the practice-area pages, attorney profiles and local signals those answers draw on.
+
+Request a free audit See measured results
+
+#### How people find you now
+
+- Practice-area-plus-city searches, where the map pack and AI Overviews take most of the attention.
+
+- AI answers to “do I need a lawyer for…”, which cite plain-language explainers.
+
+- Reviews and attorney profiles, which decide the call.
+
+#### What Atlas builds and runs for you
+
+- Practice-area and question pages written in plain language and reviewed by an attorney before they publish.
+
+- Attorney entity work: bar admissions, credentials and profiles that AI systems can verify.
+
+- Business Profile, directory and review work for every office.
+
+- Intake and CRM connection to count consultations by source.
+
+Every change is written to a ledger before it ships and graded against a baseline frozen before work starts. A number is called measured only when it comes straight from Google, your own systems or the engine’s instruments.
+
+#### The rules we build around
+
+Every page is reviewed against Model Rule 7.1 (no false or misleading statements) and your state’s advertising rules before it publishes. Atlas is paid a flat fee for marketing work: never a share of legal fees and never a fee per client retained, consistent with Rules 5.4 and 7.2.
+
+#### Measured at a cosmetic surgery practice
+
+3.4× Google Search clicks, year over year (111 → 381). Oklahoma Surgical Arts · 28 days to Dec 4, 2026
+
+29× Google Search impressions, same windows. Search Console
+
+154→991 Searches averaging a top-10 position. 28 days before launch vs 28 days to Nov 28
+
+Before/after figures, not a controlled trial. Full case study, windows and caveats →
+
+#### Questions
+
+Is this compliant with my state bar’s advertising rules?
+
+Atlas builds to them, and an attorney at the firm approves every page before it goes live. The firm remains responsible for its advertising, as the rules require.
+
+Can you charge per case or per signed client?
+
+No. Paying a marketer per client or a share of fees raises fee-sharing and referral-fee problems under Rules 5.4 and 7.2. Atlas charges flat fees.
+
+Which practice areas do you work with?
+
+Any area where clients search locally: personal injury, family, criminal defense, estate planning, immigration, employment and more.
+
+#### Request your free audit
+
+A written baseline of where you stand in Google, the map and AI answers, and what we would change first.
+
+## SEO and AI search for indoor playgrounds and family entertainment centers | Atlas Authority™
+URL: https://www.atlas-authority.com/family-entertainment/
+
+Atlas Authority / Industries / Indoor playgrounds & family venues
+
+Indoor playgrounds & family venues
+
+### Be the first place parents find on a rainy Saturday.
+
+Parents search on a phone, often the same morning: “indoor playground near me”, “kids birthday party places”, “things to do with toddlers”. The map pack, photos, hours and reviews decide where they go, and party bookings are where the revenue is.
+
+Request a free audit See measured results
+
+#### How people find you now
+
+- “Near me” searches with same-day intent, ranked by proximity, hours and reviews.
+
+- Birthday-party searches weeks ahead, which compare packages and prices.
+
+- AI answers to “what to do with kids in [city]”, which list a few venues.
+
+#### What Atlas builds and runs for you
+
+- A fast site with clear hours, prices, waivers and party packages, built for phones.
+
+- Party-booking pages connected to your booking system, with bookings counted by source.
+
+- Business Profile work, photos and events, and grid tracking across your drive-time area.
+
+- Answer pages for the questions parents ask: ages, safety, socks, food, memberships.
+
+Every change is written to a ledger before it ships and graded against a baseline frozen before work starts. A number is called measured only when it comes straight from Google, your own systems or the engine’s instruments.
+
+#### The rules we build around
+
+Photos of children are used only with a parent’s written permission. Fees are flat, or, for a venue that wants it, partly tied to online party bookings Atlas can count.
+
+#### Measured at a cosmetic surgery practice
+
+3.4× Google Search clicks, year over year (111 → 381). Oklahoma Surgical Arts · 28 days to Dec 4, 2026
+
+29× Google Search impressions, same windows. Search Console
+
+154→991 Searches averaging a top-10 position. 28 days before launch vs 28 days to Nov 28
+
+Before/after figures, not a controlled trial. Full case study, windows and caveats →
+
+#### Questions
+
+We already have a website. Do we need a new one?
+
+Not always. The audit shows whether the site is holding you back; often the fastest gains are in the map listing, photos and party pages.
+
+Can you help with memberships and passes?
+
+Yes: membership pages, renewal reminders through your CRM, and tracking of online sales by source.
+
+Can we pay based on results?
+
+Yes. Family venues can choose the prove-it model, and part of the fee can follow online party bookings that Atlas can count.
+
+#### Request your free audit
+
+A written baseline of where you stand in Google, the map and AI answers, and what we would change first.
+
+## Portfolio-wide SEO, AI search and attribution for private-equity platforms | Atlas Authority™
+URL: https://www.atlas-authority.com/private-equity/
+
+Atlas Authority / Industries / Private equity & groups
+
+Private equity & groups
+
+### One engine across the whole portfolio.
+
+A platform company buys practices with different websites, vendors and reporting. Atlas puts each one on the same engine, the same frozen baseline and the same intervention ledger, so results are comparable across locations and the group sees what worked.
+
+Request a free audit See measured results
+
+#### How people find you now
+
+- Every acquired location competing in its own local market and its own AI answers.
+
+- Brand searches that migrate during rebrands and domain consolidation, where traffic is easy to lose.
+
+- Board and lender questions about marketing return that agency reports cannot answer.
+
+#### What Atlas builds and runs for you
+
+- Turnkey onboarding of each new location onto one engine and one reporting standard.
+
+- Domain consolidation and rebrands planned so search history carries over.
+
+- Portfolio reporting: the same measured metrics for every location, with confidence stated on every line.
+
+- CRM and EMR links where vendors allow, so marketing reports reach consults and cases.
+
+- Replacement of overlapping vendor contracts, with the savings shown.
+
+Every change is written to a ledger before it ships and graded against a baseline frozen before work starts. A number is called measured only when it comes straight from Google, your own systems or the engine’s instruments.
+
+#### The rules we build around
+
+Healthcare locations are billed flat fees per location, never a percentage of clinical revenue, to stay clear of fee-splitting and corporate-practice rules. Each practice keeps control of its clinical content.
+
+#### Measured at a cosmetic surgery practice
+
+3.4× Google Search clicks, year over year (111 → 381). Oklahoma Surgical Arts · 28 days to Dec 4, 2026
+
+29× Google Search impressions, same windows. Search Console
+
+154→991 Searches averaging a top-10 position. 28 days before launch vs 28 days to Nov 28
+
+Before/after figures, not a controlled trial. Full case study, windows and caveats →
+
+#### Questions
+
+Is there portfolio pricing?
+
+Yes. Per-location pricing steps down as locations are added, and onboarding of later locations is faster because the engine is already built.
+
+How quickly can a new acquisition be onboarded?
+
+The audit and baseline come first, then the rebuild; the engine is shared, so each new location starts from a working system rather than a new vendor.
+
+Can you show the board what marketing returned?
+
+Atlas reports measured metrics with their windows and sources, separates what is measured from what is estimated, and where CRM or EMR links exist, reaches consults and cases.
+
+#### Request your free audit
+
+A written baseline of where you stand in Google, the map and AI answers, and what we would change first.
+
+## Privacy Policy — Atlas Authority™
+URL: https://www.atlas-authority.com/privacy.html
+
+← Atlas Authority
+
+Atlas Authority™
+
+### Privacy Policy
+
+Effective 30 August 2026; Jarvis Omega section added 6 December 2026 · Contact: austinkluismd@gmail.com
+
+Atlas Authority (“we”) operates a practice-operations platform for medical
+practices: website operations, measurement, and social-media management. This policy
+describes what the platform collects, why, and the choices available. It is written to be
+read, not skimmed past.
+
+#### Who the platform serves
+
+Our users are the practices we work with and their authorized staff. The platform's
+marketing and measurement plane is designed to hold no patient identity: it has no
+fields for patient names, birthdates, or addresses, and clinical systems are outside it.
+Nothing in this policy changes that boundary.
+
+#### What we collect
+
+Account and access data. Names, work email addresses, and roles of the practice
+staff who are given access, and the access records their use creates (sign-ins, actions
+taken in the console).
+
+Connected social and business accounts. When an authorized practice user connects
+a platform account (for example Google Business Profile, YouTube, Facebook, Instagram,
+TikTok, LinkedIn, or X), we receive OAuth tokens and, through them, the profile
+information, content, and performance metrics those platforms make available for the
+connected account. We never receive or ask for the account’s password — sign-in
+happens on the platform’s own pages.
+
+Website measurement. Aggregate search and website performance data for the
+practice’s own web properties (for example Google Search Console data).
+
+#### How we use it
+
+Solely to operate the platform for the practice that connected it: showing the
+practice its own performance, preparing and publishing content the practice approves, and
+keeping connections healthy. We do not sell data, we do not rent it, we do not use it for
+advertising networks, and we do not use data from one practice for another.
+
+#### Google user data
+
+Atlas Authority’s use and transfer of information received from Google APIs
+adheres to the
+Google
+API Services User Data Policy, including the Limited Use requirements. Google account
+data reached through a connection (such as Business Profile or YouTube data) is used only
+to provide the connected practice’s own dashboards and publishing features, is not
+transferred to third parties except as necessary to operate the platform or as required by
+law, and is never used for advertising.
+
+#### Jarvis Omega
+
+Jarvis Omega is a private assistant that runs on the owner’s own computer. It
+signs in only to the owner’s own Google account, with that account holder’s
+consent, and checks the account’s email address (to confirm it is that account) and its
+storage details.
+
+What it does with Google data. When the owner asks, or on a schedule the owner
+sets (for example an hourly check of new mail), it reads Gmail messages and attachments;
+labels, archives, trashes, forwards, drafts and sends messages; and creates and deletes
+Gmail filters. It reads Google Calendar and creates events. It searches and reads Google
+Drive files. The access it holds is broader than this (full Gmail, Calendar and Drive
+scopes); it uses only what is listed here.
+
+Where the data goes. Since 4 December 2026, Google data is processed on that
+computer by an on-device AI model. Before that date, Jarvis Omega used hosted AI models
+(Anthropic’s Claude), and Google data needed for a request was sent to that provider
+to answer it. Google data is not sold, not used for advertising, and not shared with
+anyone except where the owner directs it, including AI assistants the owner chooses to
+use. It is not used to develop, improve or train generalized artificial-intelligence or
+machine-learning models; no model is trained on it. Jarvis Omega does keep a record of
+which of its own tools worked, to choose tools better.
+
+Storage, retention and deletion. The long-lived Google credential (a refresh
+token) is held in the computer’s system keychain; short-lived access tokens are kept
+in memory only. Copies of Google data Jarvis Omega has read stay on that computer, on an
+encrypted disk: in its memory database, its conversation history, its action log and any attachments it
+saved.
+They are kept until the owner deletes them, and are deleted within 30 days of a request
+to the address above. Access can be revoked at any time in Google Account → Security
+→ Third-party access, which also stops all further access.
+
+Jarvis Omega’s use and transfer of information received from Google APIs
+adheres to the
+Google
+API Services User Data Policy, including the Limited Use requirements.
+
+#### Storage and protection
+
+OAuth tokens are stored server-side in an access-controlled vault, encrypted at rest,
+and are never exposed to browsers, logs, or third parties. Access to platform
+infrastructure is restricted to the platform operator. Jarvis Omega is the exception: it keeps its Google credential on the
+owner’s computer, as described in its section above.
+
+#### Data deletion
+
+Disconnect at any time. An authorized practice user can disconnect any platform
+account in the console (Connections → Disconnect). Disconnecting deletes the stored
+token for that account. Platform-side authorization can also be revoked in the
+platform’s own security settings (for example Google Account → Security →
+Third-party access, or Facebook Settings → Business Integrations).
+
+Full deletion on request. To request deletion of all data associated with a
+connected account or a practice, email
+austinkluismd@gmail.com from an address
+associated with the practice. We confirm completion by reply.
+
+#### Retention
+
+Connection tokens live until disconnected or revoked. Performance measurements are
+retained for the practice’s own historical reporting and deleted on practice
+offboarding or verified deletion request, except where law requires longer.
+
+#### Changes
+
+Material changes to this policy will be posted here with a new effective date.
+
+Atlas Authority™ · Terms of Service · atlas-authority.com
+
+## Terms of Service — Atlas Authority™
+URL: https://www.atlas-authority.com/terms.html
+
+← Atlas Authority
+
+Atlas Authority™
+
+### Terms of Service
+
+Effective 30 August 2026 · Contact: austinkluismd@gmail.com
+
+These terms govern use of the Atlas Authority platform (“the platform”) by
+the practices we work with and their authorized staff. Using the platform means agreeing
+to them.
+
+#### The service
+
+The platform provides practice-operations tooling: website operations and staging,
+performance measurement, and management of the practice’s own social and business
+accounts through each platform’s official interfaces. Access is by invitation of the
+practice and Atlas Authority.
+
+#### Accounts and authorized users
+
+Access links and credentials are issued to named practice staff and may not be shared.
+The practice is responsible for the actions of its authorized users. Connecting a
+third-party account requires the authority to act for that account on behalf of the
+practice.
+
+#### Third-party platforms
+
+Connected services (Google, Meta, TikTok, LinkedIn, X, and others) are governed by
+their own terms and policies, which apply alongside these. We interact with them only
+through their official APIs, within the permissions granted at connection. A platform may
+change or withdraw capabilities at any time; we surface such limits honestly rather than
+working around them.
+
+#### Content and approvals
+
+Content is published only through the platform’s review-and-approval path, on the
+practice’s authority. The practice is responsible for the accuracy and legality of
+the content it approves, including compliance with medical-advertising rules that apply to
+it.
+
+#### Not medical advice
+
+The platform serves practices. Nothing in the platform or on this site is medical
+advice, and the platform is not a channel for patient care or emergencies.
+
+#### Acceptable use
+
+No attempts to breach security or tenant boundaries, no use of the platform to violate
+a third-party platform’s terms, no scraping, and no use on accounts you are not
+authorized to manage.
+
+#### Disclaimers and liability
+
+The platform is provided “as is.” To the maximum extent permitted by law, we
+disclaim implied warranties and are not liable for indirect, incidental, or consequential
+damages; our aggregate liability is limited to the amounts paid for the service in the
+twelve months preceding the claim.
+
+#### Termination
+
+Either party may end service under the applicable service agreement. On offboarding,
+connections are revoked and data is handled per the
+Privacy Policy.
+
+#### Governing law
+
+These terms are governed by the laws of the State of Oklahoma, USA.
+
+#### Changes
+
+Material changes will be posted here with a new effective date.
+
+Atlas Authority™ · Privacy Policy · atlas-authority.com

@@ -344,8 +344,65 @@ Every figure Atlas publishes carries its window and source. Fees are flat and ne
 - Fixed: build fee plus flat monthly fee.
 - Prove-it: small start fee; the larger fee is due only if day-60 metrics agreed in writing are met.
 - Request an audit: {SITE}/#interest
+
+## Full text
+- Every public page as plain text: {SITE}/llms-full.txt
 """
     (ROOT / "llms.txt").write_text(llms)
+
+
+class _MainText(__import__("html.parser").parser.HTMLParser):
+    """The words a reader sees inside <main> of one built page (no script, style, picture, form or menu)."""
+    SKIP = {"script", "style", "svg", "form", "nav", "noscript", "template"}
+    BLOCK = {"p", "div", "section", "article", "tr", "dt", "dd", "blockquote", "figcaption", "summary", "details", "table", "ul", "ol", "br"}
+
+    def __init__(self, container="main"):
+        super().__init__(convert_charrefs=True)
+        self.container = container   # a page with no <main> is read from its <body>, without the header and footer
+        self.skip_tags = self.SKIP | ({"header", "footer"} if container != "main" else set())
+        self.main = 0; self.skip = 0; self.out = []; self.title = []; self.in_title = False
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "title" and not self.title and not self.main: self.in_title = True   # the page's own title, never a chart's
+        if tag == self.container: self.main += 1
+        if not self.main: return
+        if tag in self.skip_tags: self.skip += 1
+        if self.skip: return
+        if tag in ("h1", "h2", "h3", "h4"): self.out.append("\n\n" + "#" * (int(tag[1]) + 2) + " ")
+        elif tag == "li": self.out.append("\n- ")
+        elif tag in self.BLOCK: self.out.append("\n\n")
+        elif tag in ("span", "small", "label", "time", "cite", "button"): self.out.append(" ")   # the cells of a figure card sit side by side
+
+    def handle_endtag(self, tag):
+        if tag == "title": self.in_title = False
+        if self.main and tag in self.skip_tags: self.skip = max(0, self.skip - 1)
+        if self.main and not self.skip and tag in ("h1", "h2", "h3", "h4", "p", "li"): self.out.append("\n")
+        if tag == self.container: self.main = max(0, self.main - 1)
+
+    def handle_data(self, data):
+        if self.in_title: self.title.append(data)
+        if self.main and not self.skip: self.out.append(data)
+
+
+def build_llms_full():
+    """llms-full.txt: every page of the sitemap as plain text, taken from the built pages - so it can say nothing a page does not."""
+    import re as _re
+    paths = [""] + ["results/oklahoma-surgical-arts/"] + [i["slug"] + "/" for i in INDUSTRIES] + ["privacy.html", "terms.html"]
+    parts = ["# Atlas Authority - full text of every public page",
+             f"> The words of each page in {SITE}/sitemap.xml, in the sitemap's order. Short index: {SITE}/llms.txt"]
+    for u in paths:
+        f = ROOT / u / "index.html" if (not u or u.endswith("/")) else ROOT / u
+        html = f.read_text(encoding="utf-8")
+        p = _MainText("main" if "<main" in html else "body"); p.feed(html); p.close()
+        text = "".join(p.out)
+        text = _re.sub(r"[ \t\r\f\v]+", " ", text)
+        text = "\n".join(line.strip() for line in text.split("\n"))
+        text = _re.sub(r"\n{3,}", "\n\n", text).strip()
+        if not text: raise SystemExit(f"llms-full: no text read from {f}")
+        parts.append(f"## {' '.join(''.join(p.title).split())}\nURL: {SITE}/{u}\n\n{text}")
+    out = ROOT / "llms-full.txt"
+    out.write_text("\n\n".join(parts) + "\n", encoding="utf-8")
+    return out
 
 
 if __name__ == "__main__":
@@ -356,5 +413,6 @@ if __name__ == "__main__":
                                 f"The founder reads every request and will reply from {EMAIL}, usually the same day.", True))
     written.append(build_simple("interest-error/", "Request not sent | Atlas Authority™", "That didn&rsquo;t go through.",
                                 f"Please check that your name, work email, business and industry are filled in and try again, or write directly to <a class=\"textlink\" href=\"mailto:{EMAIL}\">{EMAIL}</a>.", False))
+    written.append(build_llms_full())   # last: it reads the pages written above
     for w in written:
         print("wrote", w.relative_to(ROOT))
